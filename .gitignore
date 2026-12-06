@@ -1,0 +1,23 @@
+# Ficheiros de compilação
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Ficheiros temporários
+*.tmp
+*.log
+
+# Configurações locais
+.env
+.env.local
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Publicação
+publish/
